@@ -78,3 +78,7 @@ jupyter notebook coffee-shop-analysis.ipynb
 ## Tools
 
 Microsoft Excel · Power Query · Pivot Tables / Pivot Charts · Slicers · Python · pandas · matplotlib · Jupyter
+
+## License
+
+[MIT](LICENSE)
